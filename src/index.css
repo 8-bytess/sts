@@ -1,0 +1,291 @@
+@charset "UTF-8";
+
+:root {
+  --color-black: #000000;
+  --color-dark: #121212;
+  --color-gray-dark: #222222;
+  --color-gray-mid: #6b7280;
+  --color-gray-light: #e5e7eb;
+  --color-gray-subtle: #f3f4f6;
+  --color-parchment: #f5f1e4;
+  --color-parchment-light: #faf8f3;
+  --color-white: #ffffff;
+  --color-terracotta: #bf551a;
+  --color-terracotta-dark: #a04210;
+  --color-terracotta-subtle: rgba(191, 85, 26, 0.08);
+
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-display: 'Cinzel', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: 'Space Mono', monospace;
+
+  --ease-editorial: cubic-bezier(0.25, 1, 0.5, 1);
+  --ease-in-out-smooth: cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-family: var(--font-sans);
+  background-color: var(--color-white);
+  color: var(--color-black);
+  scroll-behavior: smooth;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  overflow-x: hidden;
+  line-height: 1.6;
+  font-size: 16px;
+  background-color: var(--color-white);
+}
+
+::selection {
+  background-color: var(--color-terracotta);
+  color: var(--color-white);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-white);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-gray-light);
+  border-radius: 0px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-terracotta);
+}
+
+/* Typography Utilities */
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+.font-sans {
+  font-family: var(--font-sans);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+  letter-spacing: -0.01em;
+}
+
+/* Architectural Grid & Border System */
+.border-grid {
+  border-color: var(--color-gray-light);
+}
+
+.border-grid-dark {
+  border-color: var(--color-gray-dark);
+}
+
+.bg-parchment {
+  background-color: var(--color-parchment);
+}
+
+.bg-parchment-light {
+  background-color: var(--color-parchment-light);
+}
+
+.text-terracotta {
+  color: var(--color-terracotta);
+}
+
+.bg-terracotta {
+  background-color: var(--color-terracotta);
+}
+
+/* Minimalist Editorial Buttons */
+.btn-editorial {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 1rem 2.25rem;
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  background-color: var(--color-black);
+  color: var(--color-white);
+  border: 1px solid var(--color-black);
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.4s var(--ease-editorial);
+  text-decoration: none;
+}
+
+.btn-editorial:hover {
+  background-color: var(--color-terracotta);
+  border-color: var(--color-terracotta);
+  color: var(--color-white);
+  transform: translateY(-2px);
+}
+
+.btn-editorial-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 1rem 2.25rem;
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  background-color: transparent;
+  color: var(--color-black);
+  border: 1px solid var(--color-black);
+  cursor: pointer;
+  transition: all 0.4s var(--ease-editorial);
+  text-decoration: none;
+}
+
+.btn-editorial-outline:hover {
+  background-color: var(--color-black);
+  color: var(--color-white);
+  transform: translateY(-2px);
+}
+
+.btn-editorial-terracotta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 1rem 2.25rem;
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  background-color: var(--color-terracotta);
+  color: var(--color-white);
+  border: 1px solid var(--color-terracotta);
+  cursor: pointer;
+  transition: all 0.4s var(--ease-editorial);
+  text-decoration: none;
+}
+
+.btn-editorial-terracotta:hover {
+  background-color: var(--color-terracotta-dark);
+  border-color: var(--color-terracotta-dark);
+  transform: translateY(-2px);
+}
+
+/* Image Hover Zoom / Mask Container */
+.img-reveal-wrapper {
+  overflow: hidden;
+  position: relative;
+}
+
+.img-reveal-wrapper img {
+  transition: transform 0.8s var(--ease-editorial);
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.img-reveal-wrapper:hover img {
+  transform: scale(1.05);
+}
+
+/* Horizontal Scroll Styles */
+.horizontal-container {
+  overflow: hidden;
+  width: 100%;
+}
+
+.horizontal-track {
+  display: flex;
+  flex-wrap: nowrap;
+  width: max-content;
+  will-change: transform;
+}
+
+/* Minimal Layout Containers */
+.container-editorial {
+  width: 100%;
+  max-width: 1440px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: clamp(1.25rem, 5vw, 4rem);
+  padding-right: clamp(1.25rem, 5vw, 4rem);
+}
+
+.container-wide {
+  width: 100%;
+  max-width: 1720px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: clamp(1.25rem, 4vw, 3rem);
+  padding-right: clamp(1.25rem, 4vw, 3rem);
+}
+
+/* Architectural Line Accents */
+.arch-rule {
+  height: 1px;
+  background-color: var(--color-gray-light);
+  width: 100%;
+}
+
+.arch-rule-dark {
+  height: 1px;
+  background-color: var(--color-gray-dark);
+  width: 100%;
+}
+
+/* Tag / Category Badge */
+.category-tag {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-terracotta);
+  padding: 0.25rem 0.65rem;
+  border: 1px solid rgba(191, 85, 26, 0.25);
+  background-color: var(--color-terracotta-subtle);
+}
+
+/* Subtle Link underline animation */
+.link-editorial {
+  position: relative;
+  text-decoration: none;
+  color: inherit;
+  display: inline-block;
+}
+
+.link-editorial::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 1px;
+  bottom: -2px;
+  left: 0;
+  background-color: var(--color-terracotta);
+  transition: width 0.3s var(--ease-editorial);
+}
+
+.link-editorial:hover::after {
+  width: 100%;
+}

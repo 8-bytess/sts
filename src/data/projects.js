@@ -1,0 +1,122 @@
+export const projects = [
+  {
+    id: "mercer-island-beach-residence",
+    title: "Mercer Island Waterfront Residence",
+    location: "Mercer Island, WA",
+    category: "Living Room",
+    year: "2024",
+    area: "6,200 sq.ft",
+    image: "/assets/images/bb-plugin/cache/MLS_02-800x533-landscape-edc09ab949ea7ca8164c2aafcb352970-.jpg",
+    description: "Curated transitional coastal elegance maximizing expansive Lake Washington panoramas. Custom tactile boucle seating and natural white oak anchor points.",
+    palette: ["#121212", "#bf551a", "#e5e7eb", "#f5f1e4"],
+    featured: true
+  },
+  {
+    id: "art-deco-grand-hall",
+    title: "Art Deco Grand Hall",
+    location: "Queen Anne, Seattle",
+    category: "Grand Spaces",
+    year: "2024",
+    area: "5,400 sq.ft",
+    image: "/assets/images/bb-plugin/cache/Web01-800x533-landscape-93100700e7ec5f101c31f7e73b96d85f-.jpg",
+    description: "Timeless living room design bridging classical architectural motifs with modern European minimalist silhouettes.",
+    palette: ["#1e1e1e", "#d4af37", "#f5f1e4"],
+    featured: true
+  },
+  {
+    id: "matthews-beach-dining",
+    title: "Matthew's Beach Luxury Dining",
+    location: "Matthews Beach, Seattle",
+    category: "Dining Room",
+    year: "2024",
+    area: "3,800 sq.ft",
+    image: "/assets/images/bb-plugin/cache/Web_13-2-800x533-landscape-9a72c8176fabf058be41f9032c0ef08d-.jpg",
+    description: "Architectural dining room installation with sculptural lighting, organic wood textures, and refined brass appointments.",
+    palette: ["#2b2b2b", "#bf551a", "#ffffff"],
+    featured: true
+  },
+  {
+    id: "contemporary-angled-pavilion",
+    title: "Highland Modern Pavilion",
+    location: "Capitol Hill, Seattle",
+    category: "Living Room",
+    year: "2024",
+    area: "4,600 sq.ft",
+    image: "/assets/images/bb-plugin/cache/Web_01-800x533-landscape-2bcc23357ae7182f4df446e7b0671da2-.jpeg",
+    description: "Contemporary living room framed by large floor-to-ceiling angled windows, calibrated for dramatic natural daylighting.",
+    palette: ["#000000", "#6b7280", "#faf8f3"],
+    featured: true
+  },
+  {
+    id: "midcentury-japandi-sanctuary",
+    title: "Mid-Century Japandi Sanctuary",
+    location: "Bellevue, WA",
+    category: "Living Room",
+    year: "2023",
+    area: "4,100 sq.ft",
+    image: "/assets/images/bb-plugin/cache/3a-800x534-landscape-16a364c152c94ba324967bcee6c535d4-.jpg",
+    description: "Japanese-influenced mid-century staging featuring low-slung seating, woven fiber accents, and muted warm earth tones.",
+    palette: ["#3d312a", "#bf551a", "#ede8d8"],
+    featured: true
+  },
+  {
+    id: "mercer-island-executive-suite",
+    title: "Mercer Island Executive Office",
+    location: "Mercer Island, WA",
+    category: "Workspaces",
+    year: "2024",
+    area: "2,200 sq.ft",
+    image: "/assets/images/bb-plugin/cache/200518_KellyWeisfield_016_Full-800x533-landscape-b704056fd3e322ee5c13c380d5981390-.jpg",
+    description: "Private executive library and workspace featuring custom dark wood joinery, architectural lighting, and tailored leather seating.",
+    palette: ["#1c1a17", "#994719", "#f5f1e4"],
+    featured: false
+  },
+  {
+    id: "ballard-modernist-residence",
+    title: "Ballard Contemporary Loft",
+    location: "Ballard, Seattle",
+    category: "Living Room",
+    year: "2023",
+    area: "2,900 sq.ft",
+    image: "/assets/images/bb-plugin/cache/11-1-800x533-landscape-802b79e6ba8aaf589c28da7c125f4113-.jpg",
+    description: "Open-concept modern living staged with tailored sculptural sectionals, tactile woolen rugs, and commissioned monochrome art.",
+    palette: ["#1f2937", "#bf551a", "#ffffff"],
+    featured: false
+  },
+  {
+    id: "transitional-waterfront-estate",
+    title: "Lake Washington Transitional Estate",
+    location: "Mercer Island, WA",
+    category: "Living Room",
+    year: "2024",
+    area: "7,800 sq.ft",
+    image: "/assets/images/bb-plugin/cache/Web_34-800x533-landscape-67a46d4ec1cfae49da04e937a6daeddc-.jpg",
+    description: "Luxury transitional staging for high-value waterfront property, accentuating architectural proportions and panoramic lake vistas.",
+    palette: ["#18181b", "#bf551a", "#f4efe6"],
+    featured: true
+  },
+  {
+    id: "staged-primary-suite",
+    title: "Madrona Minimalist Primary Suite",
+    location: "Madrona, Seattle",
+    category: "Bedroom",
+    year: "2023",
+    area: "3,400 sq.ft",
+    image: "/assets/images/bb-plugin/cache/08-800x534-landscape-d417401018f8631385d98302b39b684e-.jpg",
+    description: "Serene bedroom sanctuary with textured linen drapery, warm oak bedside accents, and gentle architectural illumination.",
+    palette: ["#262626", "#d97706", "#f9fafb"],
+    featured: false
+  },
+  {
+    id: "bellevue-architectural-nook",
+    title: "Bellevue Precision Office Nook",
+    location: "Bellevue, WA",
+    category: "Workspaces",
+    year: "2023",
+    area: "1,800 sq.ft",
+    image: "/assets/images/bb-plugin/cache/MLS_17-1-800x533-landscape-151a577d4b0e9ec53ee12e8249a4add9-.jpg",
+    description: "Intelligent utilization of transitional spaces, presenting luxury work-from-home efficiency with bespoke furniture layout.",
+    palette: ["#111827", "#bf551a", "#e5e7eb"],
+    featured: false
+  }
+];

@@ -5,30 +5,35 @@ import mimetypes
 
 PORT = 8080
 
-class CleanHandler(http.server.SimpleHTTPRequestHandler):
+class SPAHandler(http.server.SimpleHTTPRequestHandler):
+    def __init__(self, *args, **kwargs):
+        dist_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'dist')
+        super().__init__(*args, directory=dist_dir, **kwargs)
+
     def end_headers(self):
-        # Enable CORS and caching headers for local testing
         self.send_header('Access-Control-Allow-Origin', '*')
         super().end_headers()
 
-    def translate_path(self, path):
-        # First translate using standard SimpleHTTPRequestHandler
-        full_path = super().translate_path(path)
-        # If it's a directory, SimpleHTTPRequestHandler looks for index.html automatically.
-        # If it's a path without extension and not a directory, check if path/index.html or path.html exists
-        if not os.path.exists(full_path):
-            if os.path.exists(full_path + '.html'):
-                return full_path + '.html'
-            if os.path.exists(os.path.join(full_path, 'index.html')):
-                return os.path.join(full_path, 'index.html')
-        return full_path
+    def do_GET(self):
+        # Strip query strings and hash
+        clean_path = self.path.split('?')[0].split('#')[0]
+        dist_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'dist')
+        local_file = os.path.join(dist_dir, clean_path.lstrip('/'))
+
+        # If it's a real file that exists, serve it normally
+        if os.path.isfile(local_file):
+            return super().do_GET()
+
+        # If it doesn't exist, fallback to dist/index.html for React Router SPA
+        self.path = '/index.html'
+        return super().do_GET()
 
 if __name__ == '__main__':
-    # Ensure current directory is root
-    os.chdir(os.path.dirname(os.path.abspath(__file__)))
-    print(f"Starting Seattle Staged To Sell clone preview server at http://localhost:{PORT}")
+    base_dir = os.path.dirname(os.path.abspath(__file__))
+    os.chdir(base_dir)
+    print(f"Starting Seattle Staged To Sell React SPA Server at http://localhost:{PORT}")
     socketserver.TCPServer.allow_reuse_address = True
-    with socketserver.TCPServer(("", PORT), CleanHandler) as httpd:
+    with socketserver.TCPServer(("", PORT), SPAHandler) as httpd:
         try:
             httpd.serve_forever()
         except KeyboardInterrupt:
