@@ -1,0 +1,12 @@
+{
+  "name": "seattle-staged-to-sell-clone",
+  "version": "1.0.0",
+  "description": "Complete local clone of Seattle Staged To Sell (https://www.seattlestagedtosell.com)",
+  "scripts": {
+    "start": "python serve.py",
+    "serve": "npx serve -l 8080"
+  },
+  "keywords": ["staging", "interior-design", "seattle", "website-clone"],
+  "author": "",
+  "license": "ISC"
+}
