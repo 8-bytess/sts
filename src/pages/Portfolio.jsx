@@ -17,15 +17,15 @@ export default function Portfolio() {
     <div style={{ backgroundColor: 'var(--color-white)', paddingTop: 'clamp(6rem, 10vw, 8.5rem)', minHeight: '100vh' }}>
       
       {/* Editorial Title Banner */}
-      <section style={{ padding: 'clamp(2rem, 5vw, 4rem) 0', borderBottom: '1px solid var(--color-gray-light)', backgroundColor: 'var(--color-parchment-light)' }}>
+      <section style={{ padding: 'clamp(2rem, 4vw, 3.5rem) 0', borderBottom: '1px solid var(--color-gray-light)', backgroundColor: 'var(--color-parchment-light)' }}>
         <div className="container-wide">
-          <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.75rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: 'var(--color-terracotta)', display: 'block', marginBottom: '0.5rem' }}>
+          <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.6875rem', letterSpacing: '0.18em', textTransform: 'uppercase', color: 'var(--color-terracotta)', display: 'block', marginBottom: '0.5rem' }}>
             Curated Works &bull; 2011 &ndash; 2025
           </span>
-          <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(2.5rem, 5vw, 4.5rem)', color: 'var(--color-black)', margin: 0, lineHeight: 1.05 }}>
+          <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(1.75rem, 6.5vw, 4rem)', color: 'var(--color-black)', margin: 0, lineHeight: 1.1, overflowWrap: 'break-word', wordBreak: 'break-word' }}>
             Staging Portfolio
           </h1>
-          <p style={{ fontFamily: 'var(--font-sans)', fontSize: '1.05rem', color: 'var(--color-gray-mid)', maxWidth: '580px', marginTop: '1rem', lineHeight: 1.6 }}>
+          <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'clamp(0.9rem, 2vw, 1.05rem)', color: 'var(--color-gray-mid)', maxWidth: '580px', marginTop: '0.75rem', lineHeight: 1.6 }}>
             Explore our curated residential transformations across Seattle, Mercer Island, Bellevue, and Lake Washington. Every space is tailored to its architectural character.
           </p>
         </div>
@@ -88,12 +88,13 @@ export default function Portfolio() {
                 }}
                 className="group"
               >
-                {/* Image Container with Zoom */}
+                {/* Image Container with Zoom & Prominent Height */}
                 <div
                   className="img-reveal-wrapper"
                   style={{
                     position: 'relative',
-                    aspectRatio: '16 / 10',
+                    width: '100%',
+                    height: 'clamp(250px, 42vh, 440px)',
                     overflow: 'hidden',
                     backgroundColor: '#111'
                   }}

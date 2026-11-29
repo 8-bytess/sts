@@ -123,8 +123,8 @@ export default function HorizontalScroll() {
         style={{
           display: 'flex',
           flexWrap: 'nowrap',
-          padding: 'clamp(2rem, 4vw, 4rem) clamp(1.5rem, 4vw, 4rem)',
-          gap: 'clamp(1.5rem, 3vw, 3rem)'
+          padding: 'clamp(1.5rem, 4vw, 4rem) clamp(1rem, 4vw, 4rem)',
+          gap: 'clamp(1rem, 3vw, 3rem)'
         }}
       >
         {featuredProjects.map((project, idx) => (
@@ -132,7 +132,7 @@ export default function HorizontalScroll() {
             key={project.id}
             className="horizontal-panel"
             style={{
-              flex: '0 0 clamp(320px, 48vw, 680px)',
+              flex: '0 0 clamp(290px, 48vw, 680px)',
               display: 'flex',
               flexDirection: 'column',
               backgroundColor: '#181818',
@@ -141,14 +141,15 @@ export default function HorizontalScroll() {
               position: 'relative'
             }}
           >
-            {/* Project Image */}
+            {/* Project Image - Prominent Visual Height */}
             <div
               className="img-reveal-wrapper"
               style={{
                 width: '100%',
-                height: 'clamp(280px, 34vh, 440px)',
+                height: 'clamp(260px, 42vh, 460px)',
                 position: 'relative',
-                overflow: 'hidden'
+                overflow: 'hidden',
+                backgroundColor: '#111'
               }}
             >
               <img

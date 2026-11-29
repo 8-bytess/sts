@@ -36,19 +36,19 @@ export default function HomeStaging() {
           <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.75rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: 'var(--color-terracotta)', display: 'block', marginBottom: '0.5rem' }}>
             Primary Discipline &bull; Greater Seattle &amp; Eastside
           </span>
-          <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(2.5rem, 5vw, 4.5rem)', color: 'var(--color-black)', margin: 0, lineHeight: 1.05 }}>
+          <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(1.75rem, 6vw, 4rem)', color: 'var(--color-black)', margin: 0, lineHeight: 1.1, overflowWrap: 'break-word', wordBreak: 'break-word' }}>
             Home Staging Services
           </h1>
-          <p style={{ fontFamily: 'var(--font-sans)', fontSize: '1.05rem', color: 'var(--color-gray-mid)', maxWidth: '640px', marginTop: '1rem', lineHeight: 1.6 }}>
+          <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'clamp(0.9rem, 2vw, 1.05rem)', color: 'var(--color-gray-mid)', maxWidth: '640px', marginTop: '0.75rem', lineHeight: 1.6 }}>
             Over 15 years turning vacant and occupied properties into irresistible real estate listings. Our staging consistently accelerates mutual acceptance and commands top-tier valuation.
           </p>
         </div>
       </section>
 
       {/* Services Breakdown */}
-      <section style={{ padding: 'clamp(3rem, 6vw, 6rem) 0' }}>
+      <section style={{ padding: 'clamp(2rem, 4vw, 5rem) 0' }}>
         <div className="container-wide">
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '3.5rem' }}>
+          <div style={{ display: 'flex', flexDirection: 'column', gap: '2.5rem' }}>
             {stagingServices.map((service) => (
               <div
                 key={service.id}
@@ -56,7 +56,7 @@ export default function HomeStaging() {
                   border: '1px solid var(--color-gray-light)',
                   backgroundColor: 'var(--color-white)',
                   display: 'grid',
-                  gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))',
+                  gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
                   alignItems: 'stretch'
                 }}
               >

@@ -13,23 +13,23 @@ export default function InteriorDesign() {
           <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.75rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: 'var(--color-terracotta)', display: 'block', marginBottom: '0.5rem' }}>
             Bespoke Living Spaces &bull; Full Scope
           </span>
-          <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(2.5rem, 5vw, 4.5rem)', color: 'var(--color-black)', margin: 0, lineHeight: 1.05 }}>
+          <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(1.75rem, 6vw, 4rem)', color: 'var(--color-black)', margin: 0, lineHeight: 1.1, overflowWrap: 'break-word', wordBreak: 'break-word' }}>
             Interior Design Services
           </h1>
-          <p style={{ fontFamily: 'var(--font-sans)', fontSize: '1.05rem', color: 'var(--color-gray-mid)', maxWidth: '640px', marginTop: '1rem', lineHeight: 1.6 }}>
+          <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'clamp(0.9rem, 2vw, 1.05rem)', color: 'var(--color-gray-mid)', maxWidth: '640px', marginTop: '0.75rem', lineHeight: 1.6 }}>
             Tailored residential interior architecture and curation for discerning homeowners. We shape refined, enduring environments that express how you truly want to live.
           </p>
         </div>
       </section>
 
       {/* Services Grid */}
-      <section style={{ padding: 'clamp(3rem, 6vw, 6rem) 0' }}>
+      <section style={{ padding: 'clamp(2rem, 4vw, 5rem) 0' }}>
         <div className="container-wide">
           <div
             style={{
               display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))',
-              gap: '2.5rem'
+              gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
+              gap: '2rem'
             }}
           >
             {interiorDesignServices.map((service) => (

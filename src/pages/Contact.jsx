@@ -28,19 +28,19 @@ export default function Contact() {
           <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.75rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: 'var(--color-terracotta)', display: 'block', marginBottom: '0.5rem' }}>
             Direct Studio Inquiry &bull; Rapid Response
           </span>
-          <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(2.5rem, 5vw, 4.5rem)', color: 'var(--color-black)', margin: 0, lineHeight: 1.05 }}>
+          <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(1.75rem, 6vw, 4rem)', color: 'var(--color-black)', margin: 0, lineHeight: 1.1, overflowWrap: 'break-word', wordBreak: 'break-word' }}>
             Request Consultation
           </h1>
-          <p style={{ fontFamily: 'var(--font-sans)', fontSize: '1.05rem', color: 'var(--color-gray-mid)', maxWidth: '640px', marginTop: '1rem', lineHeight: 1.6 }}>
+          <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'clamp(0.9rem, 2vw, 1.05rem)', color: 'var(--color-gray-mid)', maxWidth: '640px', marginTop: '0.75rem', lineHeight: 1.6 }}>
             Whether preparing a multi-million dollar waterfront listing or seeking turnkey interior architecture for your family residence, our team provides custom, room-by-room proposals within 24 business hours.
           </p>
         </div>
       </section>
 
       {/* Main Grid: Form & Studio Coordinates */}
-      <section style={{ padding: 'clamp(3rem, 6vw, 6rem) 0' }}>
+      <section style={{ padding: 'clamp(2rem, 4vw, 5rem) 0' }}>
         <div className="container-wide">
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: 'clamp(2.5rem, 5vw, 5rem)' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: 'clamp(2rem, 4vw, 4rem)' }}>
             
             {/* Form Column */}
             <div>

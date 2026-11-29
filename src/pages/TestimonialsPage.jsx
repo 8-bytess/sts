@@ -11,18 +11,18 @@ export default function TestimonialsPage() {
           <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.75rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: 'var(--color-terracotta)', display: 'block', marginBottom: '0.5rem' }}>
             Client &amp; Broker Voice &bull; 100% Verified
           </span>
-          <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(2.5rem, 5vw, 4.5rem)', color: 'var(--color-black)', margin: 0, lineHeight: 1.05 }}>
+          <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(1.75rem, 6vw, 4rem)', color: 'var(--color-black)', margin: 0, lineHeight: 1.1, overflowWrap: 'break-word', wordBreak: 'break-word' }}>
             Client Testimonials
           </h1>
-          <p style={{ fontFamily: 'var(--font-sans)', fontSize: '1.05rem', color: 'var(--color-gray-mid)', maxWidth: '640px', marginTop: '1rem', lineHeight: 1.6 }}>
+          <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'clamp(0.9rem, 2vw, 1.05rem)', color: 'var(--color-gray-mid)', maxWidth: '640px', marginTop: '0.75rem', lineHeight: 1.6 }}>
             Hear directly from managing brokers, luxury realtors, and Pacific Northwest homeowners who have trusted Seattle Staged To Sell with their highest-value listings.
           </p>
         </div>
       </section>
 
-      <section style={{ padding: 'clamp(3rem, 6vw, 6rem) 0' }}>
+      <section style={{ padding: 'clamp(2rem, 4vw, 5rem) 0' }}>
         <div className="container-wide">
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '2.5rem' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '2rem' }}>
             {testimonials.map((item) => (
               <div key={item.id} style={{ border: '1px solid var(--color-gray-light)', padding: '2.5rem', backgroundColor: 'var(--color-white)', display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
                 <div>

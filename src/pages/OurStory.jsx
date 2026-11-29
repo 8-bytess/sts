@@ -13,19 +13,19 @@ export default function OurStory() {
           <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.75rem', letterSpacing: '0.2em', textTransform: 'uppercase', color: 'var(--color-terracotta)', display: 'block', marginBottom: '0.5rem' }}>
             Origins &bull; Founder Shirin Sarikhani
           </span>
-          <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(2.5rem, 5vw, 4.5rem)', color: 'var(--color-black)', margin: 0, lineHeight: 1.05 }}>
+          <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(1.75rem, 6vw, 4rem)', color: 'var(--color-black)', margin: 0, lineHeight: 1.1, overflowWrap: 'break-word', wordBreak: 'break-word' }}>
             Our Story &amp; Studio
           </h1>
-          <p style={{ fontFamily: 'var(--font-sans)', fontSize: '1.05rem', color: 'var(--color-gray-mid)', maxWidth: '640px', marginTop: '1rem', lineHeight: 1.6 }}>
+          <p style={{ fontFamily: 'var(--font-sans)', fontSize: 'clamp(0.9rem, 2vw, 1.05rem)', color: 'var(--color-gray-mid)', maxWidth: '640px', marginTop: '0.75rem', lineHeight: 1.6 }}>
             Founded in 2011, Seattle Staged To Sell &amp; Design was born from a singular conviction: residential staging should be treated with the same artistic rigor and material discipline as fine architecture.
           </p>
         </div>
       </section>
 
       {/* Founder Section */}
-      <section style={{ padding: 'clamp(3.5rem, 8vw, 7rem) 0', borderBottom: '1px solid var(--color-gray-light)' }}>
+      <section style={{ padding: 'clamp(2.5rem, 6vw, 6rem) 0', borderBottom: '1px solid var(--color-gray-light)' }}>
         <div className="container-editorial">
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: 'clamp(2.5rem, 5vw, 5rem)', alignItems: 'center' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: 'clamp(2rem, 5vw, 5rem)', alignItems: 'center' }}>
             
             <div className="img-reveal-wrapper" style={{ border: '1px solid var(--color-gray-light)', position: 'relative' }}>
               <img

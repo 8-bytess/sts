@@ -107,10 +107,10 @@ export default function Home() {
           <div
             style={{
               display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))',
-              gap: 'clamp(2rem, 4vw, 4rem)',
+              gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
+              gap: 'clamp(1.5rem, 4vw, 4rem)',
               alignItems: 'flex-end',
-              marginBottom: 'clamp(2.5rem, 5vw, 4.5rem)'
+              marginBottom: 'clamp(2rem, 4vw, 4rem)'
             }}
           >
             <div>
@@ -118,11 +118,13 @@ export default function Home() {
                 className="hero-headline"
                 style={{
                   fontFamily: 'var(--font-display)',
-                  fontSize: 'clamp(2.5rem, 6vw, 5.5rem)',
-                  lineHeight: 1.05,
+                  fontSize: 'clamp(1.85rem, 6.5vw, 5.5rem)',
+                  lineHeight: 1.1,
                   letterSpacing: '-0.02em',
                   color: 'var(--color-black)',
-                  margin: 0
+                  margin: 0,
+                  overflowWrap: 'break-word',
+                  wordBreak: 'break-word'
                 }}
               >
                 <span>SPATIAL ELEGANCE.</span><br />
@@ -268,13 +270,13 @@ export default function Home() {
                 style={{
                   fontFamily: 'var(--font-display)',
                   fontSize: 'clamp(2.25rem, 4vw, 3.5rem)',
-                  lineHeight: 1.15,
-                  marginBottom: '1.75rem',
+                  lineHeight: 0.75,
+                  marginBottom: '0.75rem',
                   color: 'var(--color-black)'
                 }}
               >
                 We do not decorate rooms.<br />
-                <span style={{ color: 'var(--color-terracotta)' }}>We architect emotional connections.</span>
+                <span style={{ color: 'var(--color-terracotta)',fontSize: '2.05rem',lineHeight: 0.76 }}>We architect emotional connections.</span>
               </h2>
               <div style={{ height: '2px', width: '60px', backgroundColor: 'var(--color-terracotta)', marginBottom: '1.75rem' }} />
               <p style={{ fontFamily: 'var(--font-sans)', fontSize: '1.05rem', color: '#4b5563', lineHeight: 1.8, marginBottom: '1.25rem' }}>
